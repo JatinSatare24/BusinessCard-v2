@@ -1,19 +1,25 @@
-# Digital Business Card (Legacy Version)
+# Digital Business Card 2.0 📇
 
-> **⚠️ ARCHIVED / LEARNING PROJECT**
->
-> This repository represents an early version of this project built during my frontend learning phase.
->
-> **Status:** Archived (Read-Only)
-> **Original Completion:** May 2025
+![Project Status](https://img.shields.io/badge/status-active-success)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
-## About This Project
-A simple digital business card layout focusing on semantic structure and styling.
+> **✨ A modern, responsive refactor of my original Business Card component.**
+> *Rebuilt to demonstrate clean component structure and semantic CSS.*
 
-**Tech Stack:**
-* HTML5
-* CSS3
-* Scrimba Environment
+## 🚀 Key Improvements (V2)
+This version represents a complete overhaul of my legacy codebase:
+* **Semantic HTML5:** Improved accessibility structure.
+* **Modern CSS:** Refactored styling using Flexbox for better responsiveness.
+* **Clean Code:** Standardized naming conventions and file organization.
 
-**Context:**
-This project is preserved as a history of my learning progress. I am currently working on refactoring my portfolio with modern frameworks and improved accessibility.
+## 🛠️ Tech Stack
+* **Core:** HTML5, CSS3
+* **Environment:** VS Code, Git
+* **Focus:** Component Design, Responsive Layout
+
+## 📦 How to Run
+1. Clone the repository.
+2. Open `index.html` in your browser.
+
+---
+*This project is part of my "2025 Portfolio Refactor Series".*
